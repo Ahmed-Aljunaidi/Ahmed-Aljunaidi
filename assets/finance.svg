@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="342" viewBox="0 0 1200 342" role="img" aria-labelledby="title desc">
+<title id="title">Ahmed Abdullah Aljunaidi | أحمد عبدالله الجنيدي</title>
+<desc id="desc">Finance Manager. Gold columns and a line chart on a navy field.</desc>
+<defs>
+  <linearGradient id="navy" x2="1" y2=".4"><stop stop-color="#071527"/><stop offset="1" stop-color="#122f4b"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#ffe1a0"/><stop offset="1" stop-color="#ba853a"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#aec3d9" opacity=".32"/></pattern>
+  <clipPath id="panel"><rect width="1200" height="342" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#panel)">
+  <rect width="1200" height="342" fill="url(#navy)"/>
+  <path d="M711 342L910 0h290v342Z" fill="url(#grid)"/>
+  <g fill="none" stroke="#8aaac8" opacity=".24">
+    <circle cx="992" cy="171" r="146"/><circle cx="992" cy="171" r="171" stroke-dasharray="2 8"/><circle cx="992" cy="171" r="219"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <path d="M62 66h54" stroke="#ebc47d" stroke-width="4"/>
+    <text x="137" y="74" font-size="23" letter-spacing="4" font-weight="700" fill="#efd19b">FINANCE MANAGER</text>
+    <text x="58" y="157" fill="#faf9f4" font-size="56" font-weight="700" letter-spacing="-1">Ahmed Abdullah Aljunaidi</text>
+    <text x="63" y="222" font-family="Tahoma,Arial,sans-serif" font-size="42" font-weight="bold" fill="#f3ce89" xml:lang="ar">أحمد عبدالله الجنيدي</text>
+    <text x="63" y="288" fill="#c4d6e9" font-size="25" letter-spacing="1">Odoo ERP   ·   Power BI   ·   AI &amp; Automation</text>
+  </g>
+  <g fill="url(#metal)">
+    <rect x="898" y="210" width="31" height="41" rx="4"/>
+    <rect x="950" y="165" width="31" height="86" rx="4"/>
+    <rect x="1002" y="181" width="31" height="70" rx="4"/>
+    <rect x="1054" y="125" width="31" height="126" rx="4"/>
+  </g>
+  <path d="M876 264h232" stroke="#9fb5ca" stroke-width="2"/>
+  <path d="M874 210l39-29 52-48 52 18 79-76" fill="none" stroke="#f5f7fa" stroke-linejoin="round" stroke-linecap="round" stroke-width="5"/>
+  <g fill="#102943" stroke="#ffda91" stroke-width="5">
+    <circle cx="913" cy="181" r="6"/><circle cx="965" cy="133" r="6"/><circle cx="1017" cy="151" r="6"/><circle cx="1096" cy="75" r="8"/>
+  </g>
+</g>
+</svg>
